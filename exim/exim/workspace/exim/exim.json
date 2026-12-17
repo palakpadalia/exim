@@ -1,0 +1,198 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"oepvKRuVqN\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Overview</b></span>\",\"col\":12}},{\"id\":\"OGHDKtOhhq\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Control Tower\",\"col\":3}},{\"id\":\"rDAggitxYx\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Export Shipments</b></span>\",\"col\":12}},{\"id\":\"YS4khoqRoz\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Pre Shipment\",\"col\":3}},{\"id\":\"yjIBEXWW0I\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Post Shipment\",\"col\":3}},{\"id\":\"X0AU6M7Szt\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Export Shipment\",\"col\":3}},{\"id\":\"um945rd3vw\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Container\",\"col\":3}},{\"id\":\"aTvMrNdsbs\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Container Loading Sheet\",\"col\":3}},{\"id\":\"fBr6mOgHdo\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Export Document\",\"col\":3}},{\"id\":\"EQ9r9x84yK\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Forward Booking\",\"col\":3}},{\"id\":\"x3eYyU1GQi\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Claims & Licenses</b></span>\",\"col\":12}},{\"id\":\"5kw9L4q2LG\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Duty DrawBack Claim\",\"col\":3}},{\"id\":\"xd618rN6cz\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"IGST Refund Claim\",\"col\":3}},{\"id\":\"QgRKHoMaov\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Rodtep Claim\",\"col\":3}},{\"id\":\"ZqUh4wpbsh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"BRC Management\",\"col\":3}},{\"id\":\"j4p73OOQ2E\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Advance Authorisation License\",\"col\":3}},{\"id\":\"gdQdM66DKm\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"LUT Detail\",\"col\":3}},{\"id\":\"FIhodP4rgD\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Masters & Settings</b></span>\",\"col\":12}},{\"id\":\"n8xyShc0q5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Exim Settings\",\"col\":3}},{\"id\":\"8T5wM0bLSO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Port Details\",\"col\":3}},{\"id\":\"by8GwOsise\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Packing Master\",\"col\":3}},{\"id\":\"OqQjhSfA93\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Document Template\",\"col\":3}},{\"id\":\"bR3PaOUQwG\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Contract Term\",\"col\":3}},{\"id\":\"fvOgcuIYGh\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reports</b></span>\",\"col\":12}},{\"id\":\"RtVMG1t0Od\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"APEDA RETURN EXIM\",\"col\":3}},{\"id\":\"NOdvu41XHY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hedging Details\",\"col\":3}}]",
+ "creation": "2026-12-17 12:30:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "ship",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Exim",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2026-12-17 12:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Exim",
+ "name": "Exim",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 20.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Control Tower",
+   "link_to": "control-tower",
+   "stats_filter": "[]",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Pre Shipment",
+   "link_to": "Pre Shipment",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Post Shipment",
+   "link_to": "Post Shipment",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Export Shipment",
+   "link_to": "Export Shipment",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Container",
+   "link_to": "Container",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Container Loading Sheet",
+   "link_to": "Container Loading Sheet",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Export Document",
+   "link_to": "Export Document",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Forward Booking",
+   "link_to": "Forward Booking",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Duty DrawBack Claim",
+   "link_to": "Duty DrawBack Claim",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "IGST Refund Claim",
+   "link_to": "IGST Refund Claim",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Rodtep Claim",
+   "link_to": "Rodtep Claim",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "BRC Management",
+   "link_to": "BRC Management",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Advance Authorisation License",
+   "link_to": "Advance Authorisation License",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "LUT Detail",
+   "link_to": "LUT Detail",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Exim Settings",
+   "link_to": "Exim Settings",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Port Details",
+   "link_to": "Port Details",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Packing Master",
+   "link_to": "Packing Master",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Document Template",
+   "link_to": "Document Template",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Contract Term",
+   "link_to": "Contract Term",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "APEDA RETURN EXIM",
+   "link_to": "APEDA RETURN EXIM",
+   "report_ref_doctype": "Sales Invoice",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "",
+   "label": "Hedging Details",
+   "link_to": "Hedging Details",
+   "report_ref_doctype": "Sales Order",
+   "type": "Report"
+  }
+ ],
+ "title": "Exim",
+ "type": "Workspace"
+}

@@ -1,0 +1,22 @@
+{
+ "app": "exim",
+ "bg_color": "green",
+ "creation": "2026-12-17 12:30:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_type": "App",
+ "idx": 1,
+ "label": "Exim",
+ "link": "/desk/exim",
+ "link_to": "",
+ "link_type": "External",
+ "logo_url": "/assets/exim/images/exim-logo.svg",
+ "modified": "2026-12-17 12:30:00.000000",
+ "modified_by": "Administrator",
+ "name": "Exim",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}
